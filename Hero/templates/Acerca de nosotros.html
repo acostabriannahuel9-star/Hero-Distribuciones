@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/styles.css">
+    <title>Acerca de nosotros</title>
+</head>
+<body>
+  <style>
+    body{
+      position: relative;
+      height: 80vh;
+      background-image: url("fondo.avif");
+      background-size: cover;
+      background-position: center;
+    }
+    .bloque {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.bloque h1 {
+  text-align: center;
+  color: #1f6fff;
+  margin-bottom: 15px;
+}
+
+.bloque p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+  </style>
+  <div class="bloque">
+    <h1>Nuestra Historia</h1>
+    <p>Fundada el *5 de septiembre de 2024,HERO Distribuciones S.A. nació con el objetivo 
+      de cubrir una necesidad clave en el mercado: abastecer de manera confiable 
+      y oportuna a los negocios minoristas y mayoristas* con productos de alta rotación.
+        Con una red logística en crecimiento y un equipo comprometido,
+        nos enfocamos en ser un puente sólido entre los fabricantes y los puntos de venta,
+          asegurando que cada producto llegue en las mejores condiciones.</p>
+
+  </div>
+  <div class="bloque">
+    <h1>Mision</h1>
+    <p> En HERO Distribuciones S.A.,
+    nos dedicamos a garantizar que los productos esenciales de almacén 
+      como fiambres, cereales, snacks, conservas y otros insumos
+      lleguen a nuestros clientes con la máxima frescura,
+      calidad y puntualidad. Trabajamos
+      con marcas reconocidas y proveedores confiables para ofrecer 
+      un servicio eficiente y personalizado,adaptándonos 
+      a las necesidades de cada negocio.</p>
+
+  </div>
+  <div class="bloque">
+    <h1>Valores</h1>
+    <p>
+      ֍Calidad: Solo distribuimos productos que cumplen con los más altos estándares.
+      ֍Confianza: Construimos relaciones duraderas con clientes y proveedores. 
+      ֍Innovación: Optimizamos constantemente nuestros procesos para ofrecer un servicio más rápido y eficiente.
+      ֍Compromiso:Nos involucramos con el éxito de nuestros clientes.</p>
+  </div>
+  <script>
+  const elementos = document.querySelectorAll(".fade");
+
+  window.addEventListener("scroll", () => {
+    elementos.forEach(el => {
+      const pos = el.getBoundingClientRect().top;
+      if (pos < window.innerHeight - 100) {
+        el.classList.add("show");
+      }
+    });
+  });
+
+
+</script>
+    <center><a href="../templates/index.html" class="back-link">← Volver a Inicio</a></center>
+    <br>
+<footer>
+        <br>
+        <p>&copy; 2025 Todos los derechos reservados HERO Distribucciones</p>
+    </footer>
+  
+</body>
+</html>

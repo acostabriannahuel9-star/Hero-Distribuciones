@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../Hero/static/styles.css" />
+  <title>Conservas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #fafafa;
+      font-family: Arial, sans-serif;}
+    .productos {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;        /* CLAVE */
+  justify-content: flex-start;
+  padding: 20px;
+}
+.producto {
+  width: 250px;
+}
+
+
+.producto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.producto img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.producto h3 {
+  margin: 10px 0 5px;
+}
+
+.producto p {
+  font-size: 14px;
+  color: #555;
+}
+
+.btn-consultar {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #25d366;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-consultar:hover {
+  background: #1ebe5d;
+}
+
+  </style>
+</head>
+<br>
+<body>
+  <br>
+  <div class="productos">
+  <!-- cards -->
+  <div class="producto" data-cat="Cereales">
+    <img src="almohaditas.jpeg" alt="almohaditas" width="350" height="350">
+    <center><h3>almohaditas</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+  </div>
+
+    <div class="producto" data-cat="Cereales">
+    <img src="anillosfrutales.jpg" alt="almohaditas" width="350" height="350">
+    <center><h3>anillos frutales</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+  </div>
+    <div class="producto" data-cat="Cereales">
+    <img src="cerealescopomaizsinazucar.jpg" alt="cerealescopomaizsinazucar" width="350" height="350">
+    <center><h3>Cereales Copo Maiz sin Azucar</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+  </div>
+  <div class="producto" data-cat="Cereales">
+    <img src="cerealesnutriazucarados.jpg" alt="cerealesnutriazucarados" width="350" height="350">
+    <center><h3>Cereales nutri azucarados</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+  </div>
+  <div class="producto" data-cat="Cereales">
+    <img src="cerealescopomaizsinazucar.jpg" alt="cerealescopomaizsinazucar" width="350" height="350">
+    <center><h3>Cereales Copo Maiz sin Azucar</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+  </div>
+  <div class="producto" data-cat="Cereales">
+    <img src="cerealescopomaizsinazucar.jpg" alt="almohaditas" width="350" height="350">
+    <center><h3>Cereales Copo Maiz sin Azucar</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+    <br>
+  </div>
+   <div class="producto" data-cat="Cereales">
+    <img src="puflitos.jpg" alt="almohaditas" width="350" height="350">
+    <center><h3>Cereales puflitos</h3></center>
+    <center><p>1Kg</p></center>
+    <center><a href="https://wa.me/5492645514411"
+        target="_blank"
+        class="btn-consultar">
+        consultar
+
+    </a></center>
+    <br>
+  </div>
+  </div>
+
+  
+    <br>
+  
+  
+<br>
+    <center><a href="../Hero/templates/categoria.html" class="back-link">← Volver a Atras</a></center>
+<br>
+</body>
+<br>
+</html>

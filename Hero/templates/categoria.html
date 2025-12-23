@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/styles.css">
+    <title>Catalogo</title>
+</head>
+<body>
+    <style>
+         /* ===== CATEGORÍAS ===== */
+    .cards-container {
+    padding: 50px 20px;
+    text-align: center;
+    }
+
+    .cards-container h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+    }
+
+    .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    }
+
+    .card {
+    
+    width: 250px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+    transform: translateY(-8px);
+    }
+
+    .card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    }
+
+    .card h3 {
+    margin: 15px 0 5px;
+    }
+
+    .card p {
+    font-size: 14px;
+    padding: 0 10px 15px;
+    color: #555;
+    }
+
+    .card a {
+    text-decoration: none;
+    color: inherit;
+    }
+
+    /* ===== FOOTER ===== */
+footer {
+width: 100%;
+  background-color: #1f6fff; /* azul */
+color: white;
+text-align: center;
+padding: 20px 0;
+}
+.cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+padding: 20px;
+}
+
+/* 📱 CELULAR */
+@media (max-width: 768px) {
+.cards {
+    grid-template-columns: 1fr;
+}
+}
+.card img {
+width: 100%;
+height: auto;
+}
+
+.card {
+text-align: center;
+}
+@media (max-width: 768px) {
+.hero {
+    height: 60vh;
+}
+
+.hero-content h1 {
+    font-size: 30px;
+}
+
+.hero-content p {
+    font-size: 16px;
+}
+
+.btn-hero {
+    font-size: 16px;
+    padding: 10px 20px;
+}
+}
+    </style>
+    <section id="servicio" class="cards-container" aria-label="Nuestros servicios">
+    <h2>Nuestros Productos</h2>
+    <div class="cards">
+    <div class="card">
+        <a href="../fiambres.html">
+        <img src="https://statics.dinoonline.com.ar/imagenes/full_600x600_ma/3290921_f.jpg" alt="Fiambres">
+        <h3>Fiambres</h3>
+        </a>
+        <p>Ver los tipos de fiambres que ofrecemos.</p>
+    </div>
+
+    <div class="card fade">
+        <a href="../vinos.html">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_714338-MLA79993867499_102024-O.webp" alt="Vinos">
+        <h3>Vinos</h3>
+        </a>
+        <p>Ver los tipos de vinos que ofrecemos.</p>
+    </div>
+
+    <div class="card">
+        <a href="../galletas y snacks.html">
+        <img src="https://depositoelmayorista.com.ar/wp-content/uploads/2019/12/Diseno-sin-titulo-76.png" alt="Galletas y snacks">
+        <h3>Galletas y Snacks</h3>
+        </a>
+        <p>Ver productos como Galletas, papas fritas, etc.</p>
+    </div>
+
+    <div class="card">
+        <a href="../Cereales.html">
+        <img src="https://statics.dinoonline.com.ar/imagenes/large_460x460/2150556_l.jpg" alt="Cereales">
+        <h3>Cereales</h3>
+        </a>
+        <p>Ver productos como Cereales</p>
+    </div>
+
+    <div class="card">
+        <a href="../conservas.html">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpyfix5urGiZWJmUxiQMARP0aNPSrgp015Ow&s" alt="conservas">
+        <h3>Conservas</h3>
+        </a>
+        <p>Ver productos como Aceitunas verdes, negras, aceite de oliva, etc.</p>
+    </div>
+
+    <div class="card">
+        <a href="../productos de almacen.html">
+        <img src="https://arjosimarprod.vtexassets.com/arquivos/ids/162446/Queso-Rallado-La-Quesera-40-gr-1-6494.jpg?v=637465891336200000" alt="productos de almacen">
+        <h3>Productos de Almacén</h3>
+        </a>
+        <p>Ver productos como Levaduras, queso rallado, azúcar, etc.</p>
+    </div>
+    <center><a href="../templates/index.html" class="back-link">← Volver a Inicio</a></center>
+</body>
+</html>
